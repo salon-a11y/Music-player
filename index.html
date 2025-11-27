@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musicplayer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="outer">
+   <div id="left">
+
+    <div id="Musicplayer">
+
+    <img id="displayTag" style="width: 90%; height: 60%;border-radius: 5px;box-shadow:  5px 5px 15px  rgb(60, 3, 28); " src="./media/place.webp" alt="">
+        <p style="font-size: 15px;" id="displayName" ></p>
+        <input value="0" id="slider" style="width: 80%" type="range">
+        <div>
+            
+            <i id="pre" style="font-size: 40px;color:aliceblue" class="fa-solid fa-backward-step"></i>
+            <i id="play" style="font-size: 40px;color:aliceblue" class=" fa-solid fa-circle-play"></i>
+            <i id="next" style="font-size: 40px;color:aliceblue" class=" fa-solid fa-forward-step"></i>
+        </div>
+        <input value="20" step="1" id="volume-slider" type="range">
+    </div>
+   </div>
+   <div style="font-style: unset; text-align: center;justify-content: center;"  id="right">
+<div id="Playlist-tittle">Playlist</div>
+   </div>
+    </div>
+    <script src="./app.js"></script>
+</body>
+</html>
